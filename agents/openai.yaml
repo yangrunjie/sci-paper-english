@@ -1,0 +1,3 @@
+interface:
+  display_name: "个人翻译润色工具"
+  short_description: "将力学与机械工程论文译成美式学术英语，或润色已有英文稿件。"

@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.venv/
+.cache/
+.pytest_cache/
+*.log
+*.tmp
+*.bak
+*~
+.tmp/
+tmp/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# 由本地 HTML 生成的论文全文及定位文件。
+/references/corpus/papers/
+/references/corpus/manifest.json
+/references/corpus/index.md
